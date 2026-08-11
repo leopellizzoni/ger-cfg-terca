@@ -1,1 +1,1 @@
-# ger-cfg-terca
+# teste da aula de terca
